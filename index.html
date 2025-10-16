@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub User Finder 🧑‍💻</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>GitHub User Finder 🧑‍💻</h1>
+    <div class="search-box">
+      <input type="text" id="usernameInput" placeholder="Enter GitHub username..." />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="userCard" class="card hidden">
+      <img id="avatar" alt="User Avatar" />
+      <h2 id="name"></h2>
+      <p id="bio"></p>
+      <div class="stats">
+        <p><strong>Followers:</strong> <span id="followers"></span></p>
+        <p><strong>Repositories:</strong> <span id="repos"></span></p>
+      </div>
+      <a id="profileLink" target="_blank">View Profile 🔗</a>
+    </div>
+
+    <p id="error" class="error"></p>
+  </div>
+
+  <footer>Made with ❤️ using GitHub API</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
